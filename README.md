@@ -4,7 +4,7 @@
 
 This is a free fan-made mod, still in development. Version 2.0 includes the first 35 missions of GTA III.
 
-**[English](#english) · [Español](#español)**
+**[English](#english) · [Español](#español) · [Discord](https://discord.com/invite/RXYzM3zCBv) · [YouTube](https://www.youtube.com/@oscarvidal8440)**
 
 ---
 
@@ -23,7 +23,10 @@ You don't need the green **Code** button on this page.
 
 - The **classic** GTA San Andreas for PC, version 1.0, **without mods**. The Definitive Edition does not work.
 - If you have the Steam or Rockstar Launcher version, [downgrade it to 1.0 first](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).
-- 64-bit Windows, 8 GB of RAM and about 5 GB of free space (more with the optional mods).
+- 64-bit Windows, 8 GB of RAM and about 10 GB of free space, because the installer makes a copy of your game (more with the optional mods).
+- **The Windows components the game needs.** Download `0-WINDOWS-REQUIREMENTS.rar` from the [Google Drive folder](https://drive.google.com/drive/folders/18uPC9VP00hP-lagTCdA-7CQK3tQoQM-i?usp=sharing), extract it and:
+  1. Run `VC_redist.x86.exe` and `vcredist_x86.exe`. If one says it is already installed, close it and go on.
+  2. Run `directx_Jun2010_redist.exe` and choose an empty folder. This only extracts the files: then open **`DXSETUP.exe`** in that folder to install DirectX.
 
 ### How to install
 
@@ -33,7 +36,7 @@ There is an installer, so you don't have to copy the mod by hand.
    - `Claude-Story-Setup.exe`: the installer
    - `1-MINIMUM.rar`: the mod
 2. Run **`Claude-Story-Setup.exe`** and follow its steps. It finds the files, checks your game and installs everything.
-3. Download [Patch 2](https://github.com/oscarvida/Claude-GTA-III-Story/releases/tag/v2.0-patch2) (`Claude-Story-2.0-Patch-2.zip`). With the game closed, extract it into your GTA San Andreas folder, the one with `gta_sa.exe`, and replace the files.
+3. Download [Patch 2](https://github.com/oscarvida/Claude-GTA-III-Story/releases/tag/v2.0-patch2) (`Claude-Story-2.0-Patch-2.zip`). With the game closed, extract it into the game folder where you installed the mod, and replace the files. By default the installer leaves your game untouched and makes a new copy in a folder called `Claude GTA III Story`: that is the one.
 4. Start the game. **The first start takes much longer**: don't close it.
 5. Start a **new game**.
 
@@ -42,10 +45,32 @@ There is an installer, so you don't have to copy the mod by hand.
 | File | What it adds |
 |---|---|
 | `2-HD-MODS.rar` | HD textures, vehicles, weapons and an HD Claude |
-| `3-RECOMMENDED.rar` | Other mods the author uses |
-| `4-ENB.txt` or `5-PROPER-SHADERS.rar` | Better graphics. Choose one, never both. They need extra downloads, explained in `README-INSTALL.txt` |
+| `3-RECOMMENDED.rar` | 62 more mods for the whole game ([see what's inside](#whats-in-the-recommended-mods)). You choose which ones to install |
+| `5-PROPER-SHADERS.rar` | A GTA III look for people who already use Proper Shaders, which is a separate download |
 
-If you add extras later, install Patch 2 again afterwards. The patch replaces the HD Claude with the regular one.
+`4-ENB.txt` is not an installer package: it only has the link to the [ENB graphics files](https://github.com/oscarvida/SA-DirectX-3.0-Fixes-and-Additions/releases/tag/r2), which are installed by hand. Don't use them together with Proper Shaders. The steps are in `README-INSTALL.txt`.
+
+#### What's in the recommended mods
+
+| Type | Mods |
+|---|---|
+| San Andreas map and world | 9 |
+| San Andreas pedestrians and gangs | 10 |
+| Weapons and combat | 9 |
+| Pedestrian behaviour and police | 7 |
+| San Andreas life and ambience | 5 |
+| Base files other mods need | 5 |
+| Liberty City | 4 |
+| San Andreas vehicles and gameplay | 3 |
+| General fixes | 3 |
+| Audio, effects and interface | 3 |
+| Graphics fixes for the ENB | 2 |
+| Utilities | 2 |
+| **Total** | **62** |
+
+The installer shows what each mod does, its author and what it needs. You can also read the full list in `RECOMMENDED_EN.txt`, inside `3-RECOMMENDED.rar`.
+
+If you use the installer again later, to add mods or repair the game, install Patch 2 again afterwards. The patch replaces the HD Claude with the regular one.
 
 ### How to play as Claude
 
@@ -55,7 +80,7 @@ If you add extras later, install Patch 2 again afterwards. The patch replaces th
 
 ### Something went wrong?
 
-[Open an issue](https://github.com/oscarvida/Claude-GTA-III-Story/issues). Tell us what happened and which other mods you use, and attach these files from your game folder:
+[Open an issue](https://github.com/oscarvida/Claude-GTA-III-Story/issues) or ask on [Discord](https://discord.com/invite/RXYzM3zCBv). Tell us what happened and which other mods you use, and attach these files from your game folder:
 
 - `CrashList.txt`, `cleo.log` and `modloader\modloader.log`
 - the newest file in `modloader\Claude GTA III Story\logs`
@@ -82,7 +107,10 @@ No necesitas el botón verde **Code** de esta página.
 
 - El GTA San Andreas **clásico** de PC, versión 1.0 y **sin mods**. La Definitive Edition no sirve.
 - Si tienes la versión de Steam o de Rockstar Launcher, [pásala antes a la 1.0](https://www.mixmods.com.br/2021/09/primeiros-passos-para-montar-um-gta-modificado/#Downgrade).
-- Windows de 64 bits, 8 GB de RAM y unos 5 GB libres (más con los mods opcionales).
+- Windows de 64 bits, 8 GB de RAM y unos 10 GB libres, porque el instalador hace una copia de tu juego (más con los mods opcionales).
+- **Los componentes de Windows que necesita el juego.** Descarga `0-WINDOWS-REQUIREMENTS.rar` de la [carpeta de Google Drive](https://drive.google.com/drive/folders/18uPC9VP00hP-lagTCdA-7CQK3tQoQM-i?usp=sharing), descomprímelo y:
+  1. Abre `VC_redist.x86.exe` y `vcredist_x86.exe`. Si alguno dice que ya está instalado, ciérralo y sigue.
+  2. Abre `directx_Jun2010_redist.exe` y elige una carpeta vacía. Esto solo descomprime los archivos: después abre **`DXSETUP.exe`** en esa carpeta para instalar DirectX.
 
 ### Cómo se instala
 
@@ -92,7 +120,7 @@ Hay un instalador, así que no tienes que copiar el mod a mano.
    - `Claude-Story-Setup.exe`: el instalador
    - `1-MINIMUM.rar`: el mod
 2. Abre **`Claude-Story-Setup.exe`** y sigue sus pasos. Encuentra los archivos, revisa tu juego y lo instala todo.
-3. Descarga el [Parche 2](https://github.com/oscarvida/Claude-GTA-III-Story/releases/tag/v2.0-patch2) (`Claude-Story-2.0-Patch-2.zip`). Con el juego cerrado, descomprímelo en tu carpeta de GTA San Andreas, la que tiene `gta_sa.exe`, y reemplaza los archivos.
+3. Descarga el [Parche 2](https://github.com/oscarvida/Claude-GTA-III-Story/releases/tag/v2.0-patch2) (`Claude-Story-2.0-Patch-2.zip`). Con el juego cerrado, descomprímelo en la carpeta del juego donde instalaste el mod y reemplaza los archivos. Si no cambias nada, el instalador deja tu juego como está y crea una copia en una carpeta llamada `Claude GTA III Story`: es esa.
 4. Abre el juego. **La primera vez tarda mucho más**: no lo cierres.
 5. Empieza una **partida nueva**.
 
@@ -101,10 +129,32 @@ Hay un instalador, así que no tienes que copiar el mod a mano.
 | Archivo | Qué añade |
 |---|---|
 | `2-HD-MODS.rar` | Texturas, vehículos y armas en HD, y un Claude en HD |
-| `3-RECOMMENDED.rar` | Otros mods que usa el autor |
-| `4-ENB.txt` o `5-PROPER-SHADERS.rar` | Mejores gráficos. Elige uno, nunca los dos. Necesitan otras descargas, explicadas en `LEEME-INSTALACION.txt` |
+| `3-RECOMMENDED.rar` | 62 mods más para todo el juego ([mira qué incluye](#qué-incluyen-los-mods-recomendados)). Tú eliges cuáles instalar |
+| `5-PROPER-SHADERS.rar` | El aspecto de GTA III para quien ya usa Proper Shaders, que se descarga aparte |
 
-Si añades extras más adelante, vuelve a instalar después el Parche 2. El parche sustituye el Claude HD por el normal.
+`4-ENB.txt` no es un paquete del instalador: solo contiene el enlace a los [archivos gráficos del ENB](https://github.com/oscarvida/SA-DirectX-3.0-Fixes-and-Additions/releases/tag/r2), que se instalan a mano. No los uses junto con Proper Shaders. Los pasos están en `LEEME-INSTALACION.txt`.
+
+#### Qué incluyen los mods recomendados
+
+| Tipo | Mods |
+|---|---|
+| Mapa y mundo de San Andreas | 9 |
+| Peatones y bandas de San Andreas | 10 |
+| Armas y combate | 9 |
+| Comportamiento de peatones y policía | 7 |
+| Vida y ambiente de San Andreas | 5 |
+| Archivos base que necesitan otros mods | 5 |
+| Liberty City | 4 |
+| Vehículos y jugabilidad de San Andreas | 3 |
+| Arreglos generales | 3 |
+| Sonido, efectos e interfaz | 3 |
+| Arreglos gráficos para el ENB | 2 |
+| Utilidades | 2 |
+| **Total** | **62** |
+
+El instalador muestra qué hace cada mod, quién es su autor y qué necesita. También tienes la lista completa en `RECOMENDADOS.txt`, dentro de `3-RECOMMENDED.rar`.
+
+Si vuelves a usar el instalador más adelante, para añadir mods o reparar el juego, instala otra vez el Parche 2 después. El parche sustituye el Claude HD por el normal.
 
 ### Cómo jugar con Claude
 
@@ -114,7 +164,7 @@ Si añades extras más adelante, vuelve a instalar después el Parche 2. El parc
 
 ### ¿Algo falla?
 
-[Abre un aviso (issue)](https://github.com/oscarvida/Claude-GTA-III-Story/issues). Cuenta qué pasó y qué otros mods usas, y adjunta estos archivos de la carpeta del juego:
+[Abre un aviso (issue)](https://github.com/oscarvida/Claude-GTA-III-Story/issues) o pregunta en [Discord](https://discord.com/invite/RXYzM3zCBv). Cuenta qué pasó y qué otros mods usas, y adjunta estos archivos de la carpeta del juego:
 
 - `CrashList.txt`, `cleo.log` y `modloader\modloader.log`
 - el archivo más nuevo de `modloader\Claude GTA III Story\logs`
